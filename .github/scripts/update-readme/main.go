@@ -222,7 +222,7 @@ func formatRow(r repo, dependents int) string {
 func isDockerRepo(r repo) bool {
 	nameLower := strings.ToLower(r.Name)
 	descLower := strings.ToLower(r.Description)
-	return strings.Contains(nameLower, "docker") || strings.Contains(descLower, "docker image")
+	return strings.Contains(nameLower, "docker") || strings.Contains(descLower, "docker image") || strings.Contains(descLower, "using docker")
 }
 
 func replaceSection(content, startMarker, endMarker, newContent string) string {
